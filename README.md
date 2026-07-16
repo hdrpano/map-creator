@@ -13,7 +13,7 @@ This repository contains:
 
 > If you are here for the compiled desktop app (Windows / macOS), go to **[GitHub Releases](https://github.com/hdrpano/map-creator/releases)** of this repository.
 
----
+➡️ **[Sponsor this project](https://github.com/sponsors/hdrpano)**
 
 ## map-creator (Desktop App)
 
@@ -87,8 +87,6 @@ Elevation requests require an internet connection. Missions are processed locall
 Watch the video:
 [![Watch the video](https://img.youtube.com/vi/LUwJ74JaNIQ/maxresdefault.jpg)](https://youtu.be/LUwJ74JaNIQ)
 
----
-
 ## Open Source Python project (example missions)
 
 This repo also ships small Python scripts that you can reuse or adapt.
@@ -142,8 +140,6 @@ export_litchi_csv(mission, "orbit.csv")
 - `mission.kml` — preview the path in Google Earth
 - `mission_litchi.csv` — import into Litchi Mission Hub
 
----
-
 ## Releases (compiled app)
 
 Precompiled binaries for **Windows** and **macOS** are published under the **Releases** section of this GitHub repository:
@@ -151,21 +147,15 @@ Precompiled binaries for **Windows** and **macOS** are published under the **Rel
 - Windows: `map-creator.exe` (installer/zip)
 - macOS: packaged app (see Releases)
 
----
-
 ## Support / Contact
 
 - Website: https://map-creator.com
 - Email: support@map-creator.com
 
----
-
 ## License
 
 - The **open source Python examples** in this repository are released under the license specified in `LICENSE`.
 - The **map-creator desktop application** distributed via Releases may have separate licensing/terms.
-
----
 
 ## Gaussian Splatting
 
